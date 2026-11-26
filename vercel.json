@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "buildCommand": "npm run test",
+  "functions": {
+    "api/scan.js": {"maxDuration": 60, "includeFiles": "{tokens/**,node_modules/@sparticuz/chromium/bin/**}"}
+  }
+}

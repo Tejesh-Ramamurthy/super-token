@@ -1,16 +1,20 @@
 {
   "name": "palette-live-style-extractor",
-  "version": "0.7.0",
+  "version": "0.9.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
+    "start": "node scan-server.js",
+    "dev": "node --watch scan-server.js",
     "test": "node --test tests/*.test.js"
   },
   "dependencies": {
     "express": "^4.21.2",
-    "playwright": "^1.56.1",
-    "robots-parser": "^3.0.1"
+    "robots-parser": "^3.0.1",
+    "playwright-core": "1.56.1",
+    "@sparticuz/chromium": "141.0.0"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
