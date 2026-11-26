@@ -1,0 +1,4299 @@
+{
+  "Spacing": {
+    "Components": {
+      "desktop-0": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-0}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1608:5699",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-2": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-2}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:764:2911",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-4": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-4}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:764:2912",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-6": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-6}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1608:5700",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-8": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-8}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:764:2916",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-10": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-10}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1608:5701",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-12": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-12}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1608:5698",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-14": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-14}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1608:5702",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-16": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-16}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:764:2917",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-24": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-24}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:764:2918",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-32": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-32}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:764:2919",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "desktop-40": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-40}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1608:5703",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      }
+    },
+    "Section": {
+      "condensed": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-48}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:765:2598",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "normal": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-56}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:765:2599",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "spacious": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-64}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:765:2600",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      }
+    },
+    "Document": {
+      "condensed": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-80}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:765:2601",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "normal": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-120}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:765:2602",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "spacious": {
+        "$type": "number",
+        "$value": "{Spacing primitives.spacing-160}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:765:2603",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      }
+    },
+    "Table": {
+      "Cell": {
+        "top-and-bottom": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-16}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:765:2605",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-18}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:765:2609",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        }
+      },
+      "Header Cell": {
+        "default": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-64}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:765:2610",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "large": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-96}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:765:2611",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        }
+      }
+    },
+    "Button": {
+      "Small": {
+        "top-and-bottom": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-10}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:764:2903",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-18}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:764:2904",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "icon-only-left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-10}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7637:350",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        }
+      },
+      "Regular": {
+        "top-and-bottom": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-14}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:764:2898",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-28}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:764:2902",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "icon-only- left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-14}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7637:351",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        }
+      },
+      "Large": {
+        "top-and-bottom": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-16}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:1013:5680",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-40}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:1013:5681",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "icon-only-left-and-right": {
+          "$type": "number",
+          "$value": "{Spacing primitives.spacing-16}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7637:352",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        }
+      }
+    },
+    "Tabs": {
+      "space-between-horizontal": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7599:279",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:78a55393b7577e0ee95756e3dd063cc6d5627d08/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Tabs/space-between-horizontal",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "space-between-vertical": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8272:749",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c8d69a2bb04a3178cc514523be568d0c3878144e/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Tabs/space-between-vertical",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "tab-alt-padding": {
+        "$type": "number",
+        "$value": 8,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8961:1067",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3913d16a3631c8a6cc26e0699cab5a72f2719362/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Tabs/tab-alt-padding",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "tab-alt-space-between": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13896:3056",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5ad8f695cc1fa599ccc2e123fec52995a0f17c20/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Tabs/tab-alt-space-between",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Quiz": {
+      "padding-top-bottom": {
+        "$type": "number",
+        "$value": 12,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8906:251",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:31dd0a8db63af4fe10ef37ca28b52f7f238ee893/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Quiz/padding-top-bottom",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "padding-left-right": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8906:1066",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b9abdb1e9b9f3bd0c250359a1b7f3111a9d777a4/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Quiz/padding-left-right",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "gap": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8906:1080",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6ed057216a43be749751a057b815479d9cafd42a/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Quiz/gap",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Accordions": {
+      "space-between": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7599:280",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d42c954878f34c140c9695ae4bf5ff70d57d1bf5/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Accordion/space-between",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Menu Item": {
+      "padding": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7678:331",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:73f66dabfc1690bb48032d343908778d1d3fbe71/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Menu Item/padding",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "Header": {
+        "inside-padding-top": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:9324:2072",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6120bd21b62cd3e9d56c286dfac7f99eb0803285/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Header/inside-padding-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "inside-padding-bottom": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:9325:2073",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cf4412cec6c40e48186562bd6f0d26d20dc78e13/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Header/inside-padding-bottom",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      }
+    },
+    "Forms": {
+      "field-height": {
+        "$type": "number",
+        "$value": 48,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10475:608",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9b000d8ffd0635bcb026fd928c6a54017621b066/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Forms/height",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Text Links": {
+      "Small": {
+        "$type": "number",
+        "$value": 7,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:5602:601",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "Medium": {
+        "$type": "number",
+        "$value": 11,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:5602:602",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "Large": {
+        "$type": "number",
+        "$value": 14,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:5602:600",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      }
+    }
+  },
+  "Typography": {
+    "Headings": {
+      "Jumbo": {
+        "font-size": {
+          "$type": "number",
+          "$value": 72,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:2",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ca5b0e83a77be76da0b990655fe7fb31a09f6f4a/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Jumbo/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 40.31999969482422,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:3",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:68918d12a84237773620e5e5c9be0fe8b22199c9/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Jumbo/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 47.040000915527344,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:230",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f425df95cd14a42d4e7d85fe4a341d443519c9ae/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Jumbo/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 84,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:7",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cd22e64a1c956b0ddc116709b151a9f54721873e/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Jumbo/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": -3,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:11",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dbbd2d581521b12f5240edc64d03475a8989a60e/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Jumbo/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Headline 1": {
+        "font-size": {
+          "$type": "number",
+          "$value": 56,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:12",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f1d5fa1dbe6e53493f3d6540892421b95e22781a/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 1/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 31.360000610351562,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:13",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a2d0a8ffd8f0182df5667de5830f7e29dc7ef8f4/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 1/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 40.31999969482422,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:234",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:aab2ab27cbe0ed7b0bf5b67dd69299cf265a2829/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 1/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 72,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:14",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1aea7747074f9841774f8b66bbfe951a887acdaa/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 1/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:15",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4aa6dae6b6c751e18f25d953c59d771a5e9ddd03/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 1/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Headline 2": {
+        "font-size": {
+          "$type": "number",
+          "$value": 48,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:16",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e531eccdcdab148d5ef08b86231cd6000c26437d/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 2/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 26.8799991607666,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:17",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dcd97556537ef8980abd42aefb2f7776f1e4a588/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 2/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 35.84000015258789,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:235",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cdb2b80e24239d3124ffeef954309b1300af6505/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 2/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 64,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:18",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b2f93f16e5e3622d0da164db9855780bedb40e11/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 2/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:19",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:eec8dde1dc8e2cfcc9ff1a9f63bb4e330990a832/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 2/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Headline 3": {
+        "font-size": {
+          "$type": "number",
+          "$value": 40,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:20",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:70b74ffc1d7cbf1e628abb6c3e31841bf0392746/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 3/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 22.399999618530273,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:21",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a382034c8659d3bcced5e5b9a678630a47559e29/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 3/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 31.360000610351562,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:236",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:019e66b91fcdfc8f9222a70aa3d4b86e4689ba05/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 3/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 56,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:22",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4f316b0f2da04786ef95eb6c1d0a73e274522d31/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 3/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:23",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:bf64e83ef56ffc8f92e921ae7027f27aa9aaeb3d/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 3/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Headline 4": {
+        "font-size": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:24",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0f28abd748a14746e17692687fad626aee896f53/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 4/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 15.680000305175781,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:25",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6b41617bb868d53fb9e42da1b9a5eae15683de8e/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 4/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 22.399999618530273,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:237",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:11e61c01a3382deb1af882ce6de1266162708c6d/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 4/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 40,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:26",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:8cf57b12ae67f144730eafd8f8aec19c7dc5c746/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 4/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:27",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:9da2d023dc4e37fcfbf3b063fd87f67d4f9bc8bb/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 4/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Headline 5": {
+        "font-size": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:28",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:86537efcf28ce4eb8505e636203e1648dde1800b/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 5/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 13.4399995803833,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:29",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b1f20882d5ccfe4bd1add7edef78b1c9c54da9aa/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 5/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 17.920000076293945,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:238",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:163903dd6a5b43c3f9f7f7eacbdcc69660605917/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 5/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 32,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:30",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a597ef31b725d91ebdba9f1744de7beca91a2ce8/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 5/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:31",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ff5c8dc634716521ef301cedeb4ca63b11642c5f/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 5/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Headline 6": {
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:32",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3f636512b401f257f568c14c7dec93da2b2a2d9d/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 6/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 11.199999809265137,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:33",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:61953d210e6d0276213cbe43048f80aefc9390bd/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 6/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 15.680000305175781,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:5284:239",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:67805de05d706ec08451c4cd85c45c88c9208d33/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 6/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:34",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f29647fbce3416149ddbd22082ec0bc1ee17a77e/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 6/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:35",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:9e972a72f2820ec5605ad9197908138406494603/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Headline 6/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Overline 1": {
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:36",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:9833b0b7ba2f38c875f453352ddaecac6139e9a7/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Overline 1/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 22,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:38",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a57b56a3c96594953c24c74542cb16288b758aad/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Overline 1/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 4,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:39",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d3425e7bfa33dd68af324e9b51f381d79c2a42be/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Overline 1/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Overline 2": {
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:798:5833",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:23f6fadcda54d7987d88af3cea8511d8d167343b/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Overline 2/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:798:5834",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b0af131672e2703e09a2458c7bccf8550fc39c93/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Overline 2/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 4,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:798:5835",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0501f951a3d70ed28ab326b813258a8a0fe5dade/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Overline 2/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Intro": {
+        "Intro 1": {
+          "font-size": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:655:233",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:61efef5e1fe0608de15f9bd529f88d0ff7ca499f/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 1/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 40,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:655:234",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:836e03c839d33ba31d1cbabace2e749f6c76791a/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 1/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:655:235",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:23221bf5093a21a2f331a15446f4527b98ed3875/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 1/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Intro 2": {
+          "font-size": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:655:236",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5c6a82d36659546a75e16c472d808b4a20384ec3/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 2/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 36,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:655:237",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:8389ff11311256a6fcde8eea74ef19a49a37857a/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 2/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:655:238",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:84395b308414e307c9d3a17e376c7e624593c6aa/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 2/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Intro 3": {
+          "font-size": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:1175:7413",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:581c8ed542471750cf68ea23278817cd901182ad/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 3/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:1175:7414",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:93a0af8dc55fd2a6ce9adc4a3c48b721bdd2497f/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 3/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:1175:7415",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0180886522c68607099f94b1bc0f97dd8dc5c219/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Intro 3/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        }
+      },
+      "Body": {
+        "Body 1": {
+          "font-size": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:40",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:02db604ac7821b5b854112394add515acee286a8/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 1/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:41",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:878f5e57be3cf738a7e827d3ff10aa963724adb5/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 1/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:42",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2a328bca3f8cd958831b12aaaa435f7cea19ea89/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 1/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Body 2": {
+          "font-size": {
+            "$type": "number",
+            "$value": 14,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:50",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:890821c4d5731dae29e000ece6c9d3536a8b12b1/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 2/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 22,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:51",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7ac6db68a288d75806bf717698a3b74ce4b5c176/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 2/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:52",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:cd1b7a4f5f8c1626b2504ccce88952a26b4610ba/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 2/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Body 3": {
+          "font-size": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:54",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:efd986213d6bc11e3c17bf2c0bfe869cb0f961d6/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 3/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 18,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:55",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d6c45543718f6eee399ece3e0355e9768ed5e13d/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 3/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:56",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:cb98c3ead0a72a8da2514b6de594e2ece9cea472/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body 3/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Inline 1": {
+          "font-size": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:74",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6f871ef2242c132aea2d828727fcf493f8c725cf/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 1/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:75",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7b4d28946e4a31bfd9c8a164223c1651c99634a7/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 1/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:76",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ad7ba57ca8c6235c148d5c0979b588ea489b0022/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 1/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Inline 2": {
+          "font-size": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:58",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b5e93efe94e99947399cc35cdcbe084a78e95c1b/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 2/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:63",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0ded237a58401282e0ad9cf9fbfa72bf21928552/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 2/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:66",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:de4eb9049b9d02d3cff7687825fe15c279b8da16/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 2/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Inline 3": {
+          "font-size": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:70",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:9c493c6ee9396cb09a0818200dcd9d90d6749490/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 3/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 18,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:71",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:8a46b2c2d6faa6e6ae78a1f2e717d53812e122a4/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 3/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:653:72",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:152ea221fe825b4b72f985650a2649978a509ee2/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Body/Inline 3/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        }
+      },
+      "CTA": {
+        "Large": {
+          "font-size": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:192",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2c3d55ec5d140b4c001edcf49ecd944741641321/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Large/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:193",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4b452ead560af14d28c54172b9932ac80cc3b414/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Large/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:194",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d326b62c1d33e84529092c64988218eb4628e06c/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Large/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Medium": {
+          "font-size": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:189",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0540a6bb52cd0ff14519a4df0b64657d5fc60a8b/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Medium/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:190",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:29b84ac4a9008fb473454dbbf3c36857bcd43b89/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Medium/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:191",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2b632eea9aed42a0ba76692b3bf656d7a78691c3/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Medium/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        },
+        "Small": {
+          "font-size": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:186",
+              "com.figma.scopes": [
+                "FONT_SIZE",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:41e2bed05193929bc8498601271cab1277d6af72/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Small/font-size",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "leading": {
+            "$type": "number",
+            "$value": 18,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:187",
+              "com.figma.scopes": [
+                "LINE_HEIGHT",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b3c5f458e0dcb54d0efb16c15302673962b5342a/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Small/leading",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          },
+          "letter-spacing": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:7269:188",
+              "com.figma.scopes": [
+                "LETTER_SPACING",
+                "FONT_VARIATIONS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d42e0a546eda67ce789401d08778d82ff9fd8849/-1:-1",
+                "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/CTA/Small/letter-spacing",
+                "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+                "targetVariableSetName": "Amgen"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Navigation": {
+      "Level 1": {
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:78",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a6a33fbd7594da8db5c54c7fdac2a82345b0fee0/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Level 1/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:82",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a4480d6c8b101590c19735af2c15e08f01162c66/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Level 1/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:85",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dedd17a529870ce1c7783333ee4635f0520f9c3b/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Level 1/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Level 2": {
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:86",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:51e7efc607b9b79f580d84a5451294e13feffdab/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Level 2/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 22,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:87",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f3462c0bd5ddcf7f54980ff8634f543ad3fe78fb/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Level 2/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:88",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fea5c6bee25ac1d553771410cba966b3da6be57f/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Level 2/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Utility": {
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7388:42",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0010ff4e85ef9fbc0c2e575da024a98eda566f99/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Utility/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 22,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7388:43",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:2e5ba2de1dead005a77e51c08b84de2952f2b192/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Utility/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7388:44",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:9e33c010cfab22a0c8f9a8a16528d75516349a05/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Utility/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Footer": {
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:9595:13545",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7a49c1788cb30395530036626719d9783380e167/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Footer/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 22,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:9595:13546",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:9d7b74fc1e2293012c92b98c2207f8f6bafc88e6/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Footer/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:9595:13547",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:873af10682e02ce0c61f650bd897c8a5a9c65fd8/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Navigation/Footer/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      }
+    },
+    "Data": {
+      "1": {
+        "font-size": {
+          "$type": "number",
+          "$value": 128,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:89",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e2b12eb4fc8f76da58cb404d0e4ef8a9acf1037a/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/1/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 71.68000030517578,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2836:1721",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:22532ee75d5fb5a99a16003cc086e6e4fead3dca/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/1/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 154,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:93",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6632f01d703b412757c67706a7fddd7659987f67/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/1/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 86.23999786376953,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2838:1648",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cf3a0c62fb9f5a7b643d7e516fe5cc38516ef556/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/1/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:97",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5a7730f9a59a9d1348663fabd817b8471b9441ec/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/1/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "2": {
+        "font-size": {
+          "$type": "number",
+          "$value": 96,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:98",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4d206e3f02fe0377d3e05c5eb9febf87c8b7a8cb/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/2/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 53.7599983215332,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2836:1722",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:8ed6ca65390c4831ea8d2eed21a3a2751ba815f8/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/2/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 115,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:99",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dc209ea5d7ce7823664e86b62624f22201b09a6b/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/2/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 64.4000015258789,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2838:1649",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a879d424e0b25f004cec6f9cd6c2e35ef2f5f66c/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/2/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:100",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ed32cee71e85a39eb7d2abddee1bcaf7b4eb38b6/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/2/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "3": {
+        "font-size": {
+          "$type": "number",
+          "$value": 72,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:101",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:525b0630116d7a29244e9c5dcd6c796d62f205da/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/3/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 40.31999969482422,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2836:1723",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:47e45664a6b3c0e1e6c97e81ea02d30ef77e073d/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/3/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 84,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:102",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ad092218832334c28ea4842df9faa3107dcd32b4/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/3/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 47.040000915527344,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2838:1650",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:66382bc3b6e12e19fa026823b09d1383e804c562/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/3/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:103",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:56d8fbe93890f9d09e136745184e0c33b6183f6b/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/3/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "4": {
+        "font-size": {
+          "$type": "number",
+          "$value": 56,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:104",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ed2aacd1fe53b9885e1954a9cc231c8cdb546493/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/4/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 31.360000610351562,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2836:1724",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e2eb6c192ecac73eff2139a8dfa5dfa31bdd8277/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/4/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 72,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:105",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:36e309c693d0be63055a295713a734c6f91c84a0/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/4/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 40.31999969482422,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2838:1651",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:95f6ad90ca7b65a3584e791a4fc2d1aed9c163c6/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/4/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:653:106",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d4fea64f51b2183dc1637352980861e3b2ea7a3a/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/4/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "5": {
+        "font-size": {
+          "$type": "number",
+          "$value": 40,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2195:3344",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d20c1d2391bc8e4b26c5834b9dfacbad558052e3/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/5/font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-font-size": {
+          "$type": "number",
+          "$value": 22.399999618530273,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2836:1725",
+            "com.figma.scopes": [
+              "FONT_SIZE",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5aaa28fe8a2d67f82ee96d7074bdedd4d18a0a5d/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/5/superscript-font-size",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "leading": {
+          "$type": "number",
+          "$value": 56,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2195:3345",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:10bd4b63f080751b014f87dc41281c18960e128f/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/5/leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "superscript-leading": {
+          "$type": "number",
+          "$value": 31.360000610351562,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2838:1652",
+            "com.figma.scopes": [
+              "LINE_HEIGHT",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4e8b9d2ab750d6ed096cca9a9be9163a8f51d7f9/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/5/superscript-leading",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2195:3346",
+            "com.figma.scopes": [
+              "LETTER_SPACING",
+              "FONT_VARIATIONS"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:38c8c14367f93f9ce99692fdf23ffcfb8cc77488/-1:-1",
+              "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Data/5/letter-spacing",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Spacing primitives": {
+    "spacing-0": {
+      "$type": "number",
+      "$value": 0,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:129",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-2": {
+      "$type": "number",
+      "$value": 2,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:130",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-4": {
+      "$type": "number",
+      "$value": 4,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:131",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-6": {
+      "$type": "number",
+      "$value": 6,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:135",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-8": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:138",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-10": {
+      "$type": "number",
+      "$value": 10,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:141",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-12": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:144",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-14": {
+      "$type": "number",
+      "$value": 14,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1477:11331",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-16": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:147",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-18": {
+      "$type": "number",
+      "$value": 18,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:150",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-24": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:153",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-28": {
+      "$type": "number",
+      "$value": 28,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1477:11330",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-32": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:156",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-40": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:159",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-48": {
+      "$type": "number",
+      "$value": 48,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:163",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-56": {
+      "$type": "number",
+      "$value": 56,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:166",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-60": {
+      "$type": "number",
+      "$value": 60,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:169",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-64": {
+      "$type": "number",
+      "$value": 64,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:173",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-72": {
+      "$type": "number",
+      "$value": 72,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:177",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-80": {
+      "$type": "number",
+      "$value": 80,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:181",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-96": {
+      "$type": "number",
+      "$value": 96,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:185",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-120": {
+      "$type": "number",
+      "$value": 120,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:189",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-128": {
+      "$type": "number",
+      "$value": 128,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:193",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-144": {
+      "$type": "number",
+      "$value": 144,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:197",
+        "com.figma.hiddenFromPublishing": true
+      }
+    },
+    "spacing-160": {
+      "$type": "number",
+      "$value": 160,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:651:201",
+        "com.figma.hiddenFromPublishing": true
+      }
+    }
+  },
+  "Grid": {
+    "Foundations": {
+      "display-width": {
+        "$type": "number",
+        "$value": 1440,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5012",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "outer-margin": {
+        "$type": "number",
+        "$value": 105,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5016",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "gutter": {
+        "$type": "number",
+        "$value": 30,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5019",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "container-width": {
+        "$type": "number",
+        "$value": 1230,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5025",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      }
+    },
+    "Components": {
+      "divider-padding": {
+        "$type": "number",
+        "$value": 7,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2098:155",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "divider-negative-margin": {
+        "$type": "number",
+        "$value": -23,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2098:156",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "logo-negative-margin": {
+        "$type": "number",
+        "$value": -8,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2759:5728",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "carousel-negative-margin": {
+        "$type": "number",
+        "$value": -16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2776:5729",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "comparison-vertical-negative-offset": {
+        "$type": "number",
+        "$value": -45,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2843:1632",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "comparison-vertical-negative-gap": {
+        "$type": "number",
+        "$value": -15,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2843:1633",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "comparison-horizontal-negative-offset": {
+        "$type": "number",
+        "$value": -58,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2843:1634",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "section-horizontal-negative margin": {
+        "$type": "number",
+        "$value": -180,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7470:32",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "section-vertical-negative margin": {
+        "$type": "number",
+        "$value": -140,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7470:33",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "comparison-horizontal-negative-gap": {
+        "$type": "number",
+        "$value": -18,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2843:1635",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "sticky-side-CTA-max-width": {
+        "$type": "number",
+        "$value": 285,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3015:132",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "card-top-overlap-padding": {
+        "$type": "number",
+        "$value": 114,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7570:327",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "timestamp-negative-padding": {
+        "$type": "number",
+        "$value": -24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7803:870",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "header-logo-margin": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8919:251",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e4d392661d6aba37864f25428c5ed49e2e8b48a0/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Header/logo-margin",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "ISI-width-closed": {
+        "$type": "number",
+        "$value": 1440,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:9065:261",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7e08a5b681db7e20d0e0dee1fd7edc0ca224f328/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Special/ISI-width-closed",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "ISI-width-open": {
+        "$type": "number",
+        "$value": 1440,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:9065:1080",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6fa316f65e7cf0f053d48b4bc9cb04790fbd8021/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Special/ISI-width-open",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "carousel controls-LR-padding": {
+        "$type": "number",
+        "$value": 10,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:9328:2200",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7c8d0a02fde1fa0b3b4ca53e4d6005b545963ad7/-1:-1",
+            "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Special/carousel controls-LR-padding",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Columns": {
+      "1col": {
+        "$type": "number",
+        "$value": 75,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5298",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "2col": {
+        "$type": "number",
+        "$value": 180,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5303",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "3col": {
+        "$type": "number",
+        "$value": 285,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5306",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "4col": {
+        "$type": "number",
+        "$value": 390,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5309",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "5col": {
+        "$type": "number",
+        "$value": 495,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5312",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "6col": {
+        "$type": "number",
+        "$value": 600,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5315",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "7col": {
+        "$type": "number",
+        "$value": 705,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5325",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "8col": {
+        "$type": "number",
+        "$value": 810,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5329",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "9col": {
+        "$type": "number",
+        "$value": 915,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5333",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "10col": {
+        "$type": "number",
+        "$value": 1020,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5337",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "11col": {
+        "$type": "number",
+        "$value": 1125,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5341",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      },
+      "12col": {
+        "$type": "number",
+        "$value": 1230,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:778:5345",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ]
+        }
+      }
+    },
+    "Inset": {
+      "inset-1col": {
+        "$type": "number",
+        "$value": 105,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1660:116",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      },
+      "inset-2col": {
+        "$type": "number",
+        "$value": 210,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1660:118",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      },
+      "inset-3col": {
+        "$type": "number",
+        "$value": 315,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1660:119",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      },
+      "inset-4col": {
+        "$type": "number",
+        "$value": 420,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7024:164",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      },
+      "inset-5col": {
+        "$type": "number",
+        "$value": 525,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7024:165",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      },
+      "inset-6col": {
+        "$type": "number",
+        "$value": 630,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7024:166",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    }
+  },
+  "Borders": {
+    "Weight": {
+      "weight-0": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7569:325",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:663e62055c92fea19b6e84b7a9b7fefe8ca334c0/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Weight/weight-0",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "weight-1": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:980:13882",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:afd5751dac1fd0a06043f4f824218ccf9aec55e0/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Weight/weight-1",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "weight-2": {
+        "$type": "number",
+        "$value": 2,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:980:13880",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:66bc4f05ae6cf16f58113b6d492af4add6cc1be2/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Weight/weight-2",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "weight-3": {
+        "$type": "number",
+        "$value": 3,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:980:13893",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:591c2f822ed033946462b5c7298aaaa7d16e4f37/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Weight/weight-3",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "weight-4": {
+        "$type": "number",
+        "$value": 10,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7319:33",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7d72c93fa78a3dac700a7a98372f2fe0a21101dd/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Weight/weight-4",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Cards": {
+      "Regular": {
+        "stroke-top": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:289",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f7f9431edace7ff31171cb9f0ac43127dc6c9a7f/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Regular/stroke-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-right": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:290",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7b4d689a57b0f5a4257809770c569a73745fff25/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Regular/stroke-right",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-bottom": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:291",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e04b263ff0d6a9039c4ccb8a1a1fcea3d8d86191/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Regular/stroke-bottom",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-left": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:292",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5196f8ce1ba0260bb5ff15003a41d3c5bd3aa5d5/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Regular/stroke-left",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Special": {
+        "stroke-top": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:293",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5774b946ffa7cf2e50a3f512283db9a67418d6de/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Specialty/stroke-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-right": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:294",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7c60cc32802545241274c923ca8b469065c46fbc/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Specialty/stroke-right",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-bottom": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:295",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b5714874a90862a9eeb9c39b759adddd0bd2c4f5/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Specialty/stroke-bottom",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-left": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7566:296",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c65708df8dbf6e53459bdd23f34f4809c89053c2/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Cards/Specialty/stroke-left",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      }
+    },
+    "Tabs": {
+      "default-stroke": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:9343:2238",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:149e16c761a99cda1fb2c76e2f1c696d8d4e04d6/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/default-stroke",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "default-stroke-selected": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:12041:11789",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bfe901b723953a64d774bc7f40fe1f29e589f629/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/default-stroke-selected",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "default-left-stroke": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:12041:11786",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e50c50031882f3614b4fa118193e974187c78a6e/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/default-left-stroke",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "default-left-stroke-selected": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:12041:11785",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6f6dcee5133cec8f0134c9d602ade90c7dfdbe38/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/default-left-stroke-selected",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "default-bottom-stroke-selected": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10449:1577",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d15bc7dcb8e501af7262de66e469610980d44ffe/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/default-bottom-stroke-selected",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "minimal-stroke-selected": {
+        "$type": "number",
+        "$value": 2,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:9628:1398",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b145891309dc3898d753901a4721216ffa225c02/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/minimal-stroke-selected",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "minimal-stroke-default": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10912:1668",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:365886b5be59ea0d11e0c27be491edd831cf5bc7/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/minimal-stroke-default",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "alt-stroke-default": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:12041:11790",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9a88a76054021671c44cee95e6ecf3ea5373c7fd/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/alt-stroke-default",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "alt-stroke-active": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:12041:11791",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:08ea73f56835b4a896a85dab76d82aa0b0c0e7dc/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Tabs/alt-stroke-active",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Accordion": {
+      "divider-default": {
+        "$type": "number",
+        "$value": 1,
+        "$description": "Divider between set of accordions",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10805:1800",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0d76ff42e65b7c107aefd50c5fbfc4528979ae43/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Accordion/divider-default",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "divider-active": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Divider below the accordion header",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10805:1801",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3b84a49d4163dfb285531f297156c748c338d545/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Accordion/divider-active",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "outline-default": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Outline around the individual accordion when closed",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10815:1872",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:50de783ba2e9304d98e5aed91d469ef7b7f3dde7/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Accordion/outline-default",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "outline-active": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Outline around the individual accordion when open",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10815:1873",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b2ff44e06fe394170d36d2f15d88d99a19093670/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Accordion/outline-active",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Navigation": {
+      "Dropdown": {
+        "stroke-top": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke above the main nav dropdowns (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:8503:1626",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:22d9ece8be0fe9ad59c48870951ceb89bdce118b/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Dropdown/stroke-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-bottom": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke on the bottom of the main nav dropdowns (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:8503:1627",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f9f5e25102b649f37477302f20426fa74a861f66/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Dropdown/stroke-bottom",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-left": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke on the left of the main nav dropdowns (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:8506:1638",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:23b9fa2d387b0fbeb26ee045083236897346034e/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Dropdown/stroke-left",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-right": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke on the right of the main nav dropdowns (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:8506:1639",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:70747c85abef27120e7fd3f53e36672781b3e7bf/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Dropdown/stroke-right",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Menu": {
+        "stroke-top": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke above the main nav bar (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:8503:1628",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0e1d058de173fb9bcff378144dae603738c37251/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Menu/stroke-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-bottom": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke below the main nav bar (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:8503:1629",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b6db2cc85b1004b19b56baf3413cae795efa571e/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Menu/stroke-bottom",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Utility": {
+        "stroke-top": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke above the utility bar in nav (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10561:697",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7b8a15fa63f16411f5f937052be95dde5e68321b/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Utility/stroke-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-bottom": {
+          "$type": "number",
+          "$value": 0,
+          "$description": "Used to adjust the thickness of the stroke below the utility bar in nav (set to 0 to have no visible stroke)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10561:698",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44c91d1b045f488392e1c891c6aacbd746549a50/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Utility/stroke-bottom",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Footer": {
+        "divider-top": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:11310:90",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:521d97508bec42b0daed1190e3c119994663e57d/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/Footer/divider-top",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "In Page Nav": {
+        "stroke-default": {
+          "$type": "number",
+          "$value": 1,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:11345:3366",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:55e0c2e23ba1311f9759ceacc8164399fe07d082/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/In Page Nav/stroke-default",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "stroke-active": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:11345:3367",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d18c8b719f3b2201802223206e532568e374fed4/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/In Page Nav/stroke-active",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "minimal-underline": {
+          "$type": "number",
+          "$value": 3,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:11345:3368",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:19639f1cdfade1af4e2174b83b1d3550455817a7/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Navigation/In Page Nav/minimal-underline",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      }
+    },
+    "Button": {
+      "border-high": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10659:1681",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f032b30a0f5cee3ebb5bafdbef191280d5143389/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Button/border-high",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "border-med": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10659:1682",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bc9629f66a6abc7b509c1ea24166ee1b0318d879/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Button/border-med",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "border-low": {
+        "$type": "number",
+        "$value": 2,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:10659:1683",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9a67df88d40d45e80c5373538dd307db8f45142b/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Button/border-low",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Media": {
+      "audioplayer": {
+        "$type": "number",
+        "$value": 4,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:11161:1671",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1e0490c15b151910dc5e14f989b6203867004219/-1:-1",
+            "targetVariableName": "Brand Primitives/Corner Radius/Media/audioplayer",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "Forms": {
+      "Formfield": {
+        "default-stroke": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10475:606",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0764f092d0303f231f290d073b099e0609075fa5/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Forms/Formfield/default-stroke",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "error-stroke": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10478:609",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fa81a10ee0cac96b879c35d27c67e664455a3ca6/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Forms/Formfield/error-stroke",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "selected-stroke": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10530:1074",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:809060e4bff7538dd9fdfe835264529f0e7c4556/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Forms/Formfield/selected-stroke",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      },
+      "Selections": {
+        "default-stroke": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10531:1078",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dca75297c9715471397e56c9bfca6aa82f3cba67/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Forms/Selections/default-stroke",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        },
+        "selected-stroke": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:10531:1080",
+            "com.figma.scopes": [
+              "STROKE_FLOAT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3d4f33feb741e11fa7027fca752eb671c9160ac7/-1:-1",
+              "targetVariableName": "Brand Primitives/Borders/Forms/Selections/selected-stroke",
+              "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+              "targetVariableSetName": "Amgen"
+            }
+          }
+        }
+      }
+    },
+    "Quiz": {
+      "stroke-question": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8905:1213",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c80791cf407014f28b0d742e026d912dec4d6034/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Quiz/stroke-question",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      },
+      "stroke-indicator": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8905:1214",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:59e530c4abd1761c68b65ecb1ccd11e3246b2738/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/Quiz/stroke-indicator",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    },
+    "ISI": {
+      "stroke": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:8522:1682",
+          "com.figma.scopes": [
+            "STROKE_FLOAT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:daf57e645a793cf3e0bea663cbc1fccaacdeedb1/-1:-1",
+            "targetVariableName": "Brand Primitives/Borders/ISI/stroke",
+            "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+            "targetVariableSetName": "Amgen"
+          }
+        }
+      }
+    }
+  },
+  "Icon Size": {
+    "icon-12": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2037:4852",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-16": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2037:4853",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-20": {
+      "$type": "number",
+      "$value": 20,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2037:4854",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-24": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2037:4855",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-32": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:9573:100",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-40": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:9573:101",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-48": {
+      "$type": "number",
+      "$value": 48,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2267:119",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-1col": {
+      "$type": "number",
+      "$value": "{Grid.Columns.1col}",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2267:120",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-under2col": {
+      "$type": "number",
+      "$value": 105,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2267:122",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "icon-2col": {
+      "$type": "number",
+      "$value": "{Grid.Columns.2col}",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2267:121",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    }
+  },
+  "Special": {
+    "focus-frame": {
+      "$type": "number",
+      "$value": -4,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5267:159",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      }
+    },
+    "accen-stroke-length": {
+      "$type": "number",
+      "$value": 180,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:7599:251",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:a65f160b9c286c7411751522da1a51957eca16e9/-1:-1",
+          "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Special/accent-stroke-length",
+          "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+          "targetVariableSetName": "Amgen"
+        }
+      }
+    },
+    "focus-weight": {
+      "$type": "number",
+      "$value": 2,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:8029:1078",
+        "com.figma.scopes": [
+          "STROKE_FLOAT"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:3cdd9852093ad34f71b077b951bbec4f40445dfa/-1:-1",
+          "targetVariableName": "🎲 System Primitives/Focus/weight",
+          "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+          "targetVariableSetName": "Amgen"
+        }
+      }
+    },
+    "audioplayer-padding": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:11181:3221",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:ca980f5416b7e8b1deb481b3630034da15e90ec9/-1:-1",
+          "targetVariableName": "Brand Primitives/🏋️‍♀️ Channel Sizing/Web Desktop/Component Spacing/Special/audioplayer-padding",
+          "targetVariableSetId": "VariableCollectionId:3aeeaf58c8dae2a0558ac7a266a2e4c42878a3c7/-1:-1",
+          "targetVariableSetName": "Amgen"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "🖥️ Web Desktop"
+  }
+}
